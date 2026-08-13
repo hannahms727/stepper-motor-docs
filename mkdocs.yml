@@ -1,0 +1,45 @@
+site_name: Stepper Motor Control System
+site_description: Documentation for GRBL stepper control, optical sensors, and calibration.
+site_author: Your Name
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      use_pygments: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.tasklist
+  - attr_list
+  - tables
+  - admonition
+  - toc
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Hardware & Setups: hardware.md
+  - Software & GRBL: software.md
+  - Math & Calibration: calibration.md
